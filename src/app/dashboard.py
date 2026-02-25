@@ -18,7 +18,7 @@ if "session" not in st.session_state:
     st.session_state.session = requests.Session()
 
 # Utilisation de la fonction pour charger les données
-log_path = BASE_DIR / "logs" / "dqn_LunarLander_v1" / "best_HP_1" / "events.out.tfevents.1771422769.LAPTOP-R6T5Q982.28996.8"
+log_path = BASE_DIR / "logs_training_model" / "events.out.tfevents.1772029495.LAPTOP-R6T5Q982.25800.17"
 
 @st.cache_data
 def get_log_data(path):
